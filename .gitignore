@@ -1,0 +1,10 @@
+# 编译产物
+*.o
+*.elf
+*.bin
+*.hex
+build/
+
+# 编辑器与系统文件
+.vscode/
+Thumbs.db
