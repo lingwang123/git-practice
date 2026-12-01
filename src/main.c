@@ -11,8 +11,17 @@ void led_off(void) {
     *odr &= ~(1u << 5);
 }
 
+/* 新增：简单延时，空转实现 */
+void delay(volatile uint32_t n) {
+    while (n--) { }
+}
+
 int main(void) {
-    led_on();
-    while (1) { }
+    while (1) {
+        led_on();
+        delay(200000);
+        led_off();
+        delay(200000);
+    }
     return 0;
 }
