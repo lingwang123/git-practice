@@ -7,3 +7,7 @@
 - git init / add / commit
 - git branch / switch / merge
 - git log --oneline --graph
+
+## 提交身份
+
+已改用 GitHub 匿名邮箱，公开仓库里不再暴露真实 QQ 邮箱。
