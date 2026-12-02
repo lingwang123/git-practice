@@ -19,7 +19,7 @@ void delay(volatile uint32_t n) {
 int main(void) {
     while (1) {
         led_on();
-        delay(300000);
+        delay(100000);
         led_off();
         delay(200000);
     }
